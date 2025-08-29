@@ -1,0 +1,42 @@
+D:\CDTH21D_DD\LT_Windows\QuanLyCuaHangTraSuaHKT\DAO\bin\Debug\DAO.dll
+D:\CDTH21D_DD\LT_Windows\QuanLyCuaHangTraSuaHKT\DAO\bin\Debug\DAO.pdb
+D:\CDTH21D_DD\LT_Windows\QuanLyCuaHangTraSuaHKT\DAO\bin\Debug\DTO.dll
+D:\CDTH21D_DD\LT_Windows\QuanLyCuaHangTraSuaHKT\DAO\bin\Debug\DTO.pdb
+D:\CDTH21D_DD\LT_Windows\QuanLyCuaHangTraSuaHKT\DAO\obj\Debug\DAO.csproj.AssemblyReference.cache
+D:\CDTH21D_DD\LT_Windows\QuanLyCuaHangTraSuaHKT\DAO\obj\Debug\DAO.csproj.CoreCompileInputs.cache
+D:\CDTH21D_DD\LT_Windows\QuanLyCuaHangTraSuaHKT\DAO\obj\Debug\DAO.csproj.CopyComplete
+D:\CDTH21D_DD\LT_Windows\QuanLyCuaHangTraSuaHKT\DAO\obj\Debug\DAO.dll
+D:\CDTH21D_DD\LT_Windows\QuanLyCuaHangTraSuaHKT\DAO\obj\Debug\DAO.pdb
+D:\CDTH21D_DD\LT_Windows\QuanLyCuaHangTraSuaHKT\DAO\bin\Debug\DAO.dll.config
+D:\CDTH21D_DD\LT_Windows\QuanLyCuaHangTraSuaHKT\DAO\bin\Debug\EntityFramework.dll
+D:\CDTH21D_DD\LT_Windows\QuanLyCuaHangTraSuaHKT\DAO\bin\Debug\EntityFramework.SqlServer.dll
+D:\CDTH21D_DD\LT_Windows\QuanLyCuaHangTraSuaHKT\DAO\bin\Debug\EntityFramework.xml
+D:\CDTH21D_DD\LT_Windows\QuanLyCuaHangTraSuaHKT\DAO\bin\Debug\EntityFramework.SqlServer.xml
+C:\Users\itvip\Downloads\Android\C#\WebsiteQuanLyBanHang\DAO\bin\Debug\DAO.dll.config
+C:\Users\itvip\Downloads\Android\C#\WebsiteQuanLyBanHang\DAO\bin\Debug\DAO.dll
+C:\Users\itvip\Downloads\Android\C#\WebsiteQuanLyBanHang\DAO\bin\Debug\DAO.pdb
+C:\Users\itvip\Downloads\Android\C#\WebsiteQuanLyBanHang\DAO\bin\Debug\DTO.dll
+C:\Users\itvip\Downloads\Android\C#\WebsiteQuanLyBanHang\DAO\bin\Debug\EntityFramework.dll
+C:\Users\itvip\Downloads\Android\C#\WebsiteQuanLyBanHang\DAO\bin\Debug\EntityFramework.SqlServer.dll
+C:\Users\itvip\Downloads\Android\C#\WebsiteQuanLyBanHang\DAO\bin\Debug\DTO.pdb
+C:\Users\itvip\Downloads\Android\C#\WebsiteQuanLyBanHang\DAO\bin\Debug\EntityFramework.xml
+C:\Users\itvip\Downloads\Android\C#\WebsiteQuanLyBanHang\DAO\bin\Debug\EntityFramework.SqlServer.xml
+C:\Users\itvip\Downloads\Android\C#\WebsiteQuanLyBanHang\DAO\obj\Debug\DAO.csproj.AssemblyReference.cache
+C:\Users\itvip\Downloads\Android\C#\WebsiteQuanLyBanHang\DAO\obj\Debug\DAO.csproj.CoreCompileInputs.cache
+C:\Users\itvip\Downloads\Android\C#\WebsiteQuanLyBanHang\DAO\obj\Debug\DAO.csproj.CopyComplete
+C:\Users\itvip\Downloads\Android\C#\WebsiteQuanLyBanHang\DAO\obj\Debug\DAO.dll
+C:\Users\itvip\Downloads\Android\C#\WebsiteQuanLyBanHang\DAO\obj\Debug\DAO.pdb
+C:\Users\linhm\Desktop\Đồ án I\WebsiteQuanLyBanHang-tzjbcc\WebsiteQuanLyBanHang\DAO\bin\Debug\DAO.dll.config
+C:\Users\linhm\Desktop\Đồ án I\WebsiteQuanLyBanHang-tzjbcc\WebsiteQuanLyBanHang\DAO\bin\Debug\DAO.dll
+C:\Users\linhm\Desktop\Đồ án I\WebsiteQuanLyBanHang-tzjbcc\WebsiteQuanLyBanHang\DAO\bin\Debug\DAO.pdb
+C:\Users\linhm\Desktop\Đồ án I\WebsiteQuanLyBanHang-tzjbcc\WebsiteQuanLyBanHang\DAO\bin\Debug\DTO.dll
+C:\Users\linhm\Desktop\Đồ án I\WebsiteQuanLyBanHang-tzjbcc\WebsiteQuanLyBanHang\DAO\bin\Debug\EntityFramework.dll
+C:\Users\linhm\Desktop\Đồ án I\WebsiteQuanLyBanHang-tzjbcc\WebsiteQuanLyBanHang\DAO\bin\Debug\EntityFramework.SqlServer.dll
+C:\Users\linhm\Desktop\Đồ án I\WebsiteQuanLyBanHang-tzjbcc\WebsiteQuanLyBanHang\DAO\bin\Debug\DTO.pdb
+C:\Users\linhm\Desktop\Đồ án I\WebsiteQuanLyBanHang-tzjbcc\WebsiteQuanLyBanHang\DAO\bin\Debug\EntityFramework.xml
+C:\Users\linhm\Desktop\Đồ án I\WebsiteQuanLyBanHang-tzjbcc\WebsiteQuanLyBanHang\DAO\bin\Debug\EntityFramework.SqlServer.xml
+C:\Users\linhm\Desktop\Đồ án I\WebsiteQuanLyBanHang-tzjbcc\WebsiteQuanLyBanHang\DAO\obj\Debug\DAO.csproj.AssemblyReference.cache
+C:\Users\linhm\Desktop\Đồ án I\WebsiteQuanLyBanHang-tzjbcc\WebsiteQuanLyBanHang\DAO\obj\Debug\DAO.csproj.CoreCompileInputs.cache
+C:\Users\linhm\Desktop\Đồ án I\WebsiteQuanLyBanHang-tzjbcc\WebsiteQuanLyBanHang\DAO\obj\Debug\DAO.csproj.Up2Date
+C:\Users\linhm\Desktop\Đồ án I\WebsiteQuanLyBanHang-tzjbcc\WebsiteQuanLyBanHang\DAO\obj\Debug\DAO.dll
+C:\Users\linhm\Desktop\Đồ án I\WebsiteQuanLyBanHang-tzjbcc\WebsiteQuanLyBanHang\DAO\obj\Debug\DAO.pdb
